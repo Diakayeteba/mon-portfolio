@@ -20,13 +20,14 @@
 
 <body>
 
+ 
   <!-- ===== NAVBAR ===== -->
   <nav class="navbar" id="navbar">
     <div class="nav-container">
       <div class="nav-logo">
         <a href="#hero">MD</a>
       </div>
-      <ul class="nav-links">
+      <ul class="nav-links" id="navLinks">
         <li><a href="#about" data-i18n="nav.about"></a></li>
         <li><a href="#experience" data-i18n="nav.experience"></a></li>
         <li><a href="#education" data-i18n="nav.education"></a></li>
@@ -34,14 +35,18 @@
         <li><a href="#stack" data-i18n="nav.stack"></a></li>
         <li><a href="#contact" data-i18n="nav.contact"></a></li>
       </ul>
-      <div class="lang-switcher">
-        <button class="lang-btn" data-lang="en">EN</button>
-        <span class="lang-sep">|</span>
-        <button class="lang-btn" data-lang="fr">FR</button>
+      <div class="nav-actions">
+        <div class="lang-switcher">
+          <button class="lang-btn" data-lang="en">EN</button>
+          <span class="lang-sep">|</span>
+          <button class="lang-btn" data-lang="fr">FR</button>
+        </div>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Ouvrir le menu" aria-expanded="false">
+          <i class="fas fa-bars"></i>
+        </button>
       </div>
     </div>
   </nav>
-
   <!-- ===== HERO ===== -->
   <section class="hero" id="hero">
     <div id="floatingIcons" class="floating-icons"></div>

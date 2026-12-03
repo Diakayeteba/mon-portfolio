@@ -535,7 +535,7 @@ const translations = {
           tags: ["HTML5", "CSS3", "JavaScript"],
           url: "https://gelgecbtp.vercel.app/",
           image:
-            "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80",
+            "https://www.identiteentreprise.fr/_next/image?url=https:%2F%2Fwww.identiteentreprise.fr%2Fbackend%2Ffileadmin%2Freportage-entreprise%2Fbtp%2Fbtp-chantier-00053.jpg&w=3840&q=75",
           icon: "fas fa-hard-hat",
         },
         {
@@ -575,7 +575,7 @@ const translations = {
           tags: ["HTML5", "CSS3", "JavaScript"],
           url: "https://missira-imprim-site--madoudiakayeteb.replit.app/",
           image:
-            "https://imprimeriedumaroc.com/wp-content/uploads/2022/12/maxresdefault.jpg",
+            "https://img.freepik.com/photos-premium/machines-imprimer-dans-imprimerie-moderne-technologies-ingenierie-industrie_1072114-6094.jpg",
           icon: "fas fa-print",
         },
 
@@ -1090,38 +1090,38 @@ function renderEducation() {
    Dynamic rendering — Projects
    ============================================================ */
 function renderProjects() {
-  const container = document.getElementById("projectsGrid");
+  const container = document.getElementById('projectsGrid');
   if (!container) return;
-  container.innerHTML = "";
+  container.innerHTML = '';
 
   const items = translations[currentLang]?.projects?.items ?? [];
   if (!items.length) return;
 
   items.forEach((item, idx) => {
-    const card = document.createElement("div");
-    card.className = "project-card fade-up";
+    const card = document.createElement('div');
+    card.className = 'project-card fade-up';
     card.style.transitionDelay = `${idx * 0.1}s`;
 
+    const isExternal = item.url.startsWith('http');
+    const linkAttrs  = isExternal ? 'target="_blank" rel="noopener noreferrer"' : '';
+
     const tags = Array.isArray(item.tags) ? item.tags : [];
-    const tagsHTML = tags
-      .map(
-        (tag) =>
-          `<span class="project-tag"><i class="${getTagIcon(tag)}" style="color:${getTagColor(tag)}"></i> ${tag}</span>`,
-      )
-      .join("");
+    const tagsHTML = tags.map(tag =>
+      `<span class="project-tag"><i class="${getTagIcon(tag)}" style="color:${getTagColor(tag)}"></i> ${tag}</span>`
+    ).join('');
 
     card.innerHTML = `
-      <div class="project-image">
+      <a href="${item.url}" ${linkAttrs} class="project-image" aria-label="${item.title}">
         <img src="${item.image}" alt="${item.title}" loading="lazy" />
         <div class="project-overlay">
           <i class="fas fa-external-link-alt"></i>
         </div>
-      </div>
+      </a>
       <div class="project-content">
         <h3><i class="${item.icon}"></i> ${item.title}</h3>
         <p>${item.desc}</p>
         <div class="project-tags">${tagsHTML}</div>
-        <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="project-link">
+        <a href="${item.url}" ${linkAttrs} class="project-link">
           ${item.link} <i class="fas fa-arrow-right"></i>
         </a>
       </div>
@@ -1200,11 +1200,57 @@ function initLangSwitcher() {
 }
 
 /* ============================================================
+   Mobile hamburger menu
+   ============================================================ */
+function initMobileMenu() {
+  const menuBtn  = document.getElementById('mobileMenuBtn');
+  const navLinks = document.getElementById('navLinks');
+  const navbar   = document.getElementById('navbar');
+  if (!menuBtn || !navLinks) return;
+
+  const icon = menuBtn.querySelector('i');
+
+  function closeMenu() {
+    navLinks.classList.remove('mobile-open');
+    menuBtn.setAttribute('aria-expanded', 'false');
+    if (icon) {
+      icon.classList.remove('fa-times');
+      icon.classList.add('fa-bars');
+    }
+  }
+
+  menuBtn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    const isOpen = navLinks.classList.toggle('mobile-open');
+    menuBtn.setAttribute('aria-expanded', String(isOpen));
+    if (icon) {
+      icon.classList.toggle('fa-bars', !isOpen);
+      icon.classList.toggle('fa-times', isOpen);
+    }
+  });
+
+  // Ferme le menu dès qu'on clique sur une section (ex: Contact)
+  navLinks.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', closeMenu);
+  });
+
+  // Ferme le menu si on clique en dehors ou avec Échap
+  document.addEventListener('click', (e) => {
+    if (navbar && !navbar.contains(e.target)) closeMenu();
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeMenu();
+  });
+}
+
+/* ============================================================
    DOMContentLoaded
    ============================================================ */
 document.addEventListener("DOMContentLoaded", () => {
   initNavbarScroll();
   initLangSwitcher();
+  initMobileMenu();
   initFloatingIcons();
 
   currentLang = detectLanguage();
