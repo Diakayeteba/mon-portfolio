@@ -12,53 +12,135 @@ const translations = {
     },
     hero: {
       greeting: "Hi, I'm Madou Diakayeteba",
-      title: "Full-Stack Developer & AI Master Student",
+      title: "Full-Stack Developer · AI · Cloud/DevOps & IS Architecture",
       location: "Anglet (64), France",
       cta_contact: "Contact Me",
       cta_work: "View My Work",
     },
     about: {
       title: "About Me",
-      p1: "As a first-year Master's student at the University of Pau and the Adour Region (UPPA), I am seeking a 24-month work-study placement in software development, data engineering, or DevOps. Schedule: 2-3 weeks at the company / 2-3 weeks at university",
-      p2: "An experienced Full-Stack developer (Python/Django, PHP/Laravel, JS/TypeScript, React/Next.js) and co-founder of the startup AnWKa IT Solutions, I design robust, scalable digital solutions tailored to business needs.My approach combines engineering rigor, agility, and a focus on optimization.",
+      p1: "Currently pursuing a Master 1 in Information Systems & Software Engineering (SIGLIS) at the University of Pau and the Adour Region (UPPA — Anglet) after a Master 1 in Artificial Intelligence and AWS Cloud training, I am seeking a 3-to-5-month internship (April – August 2027) in Full-Stack Development, AI/Data, Cloud/DevOps, IT Project Management, or Information Systems Architecture.",
+      p2: "Holder of the French National Student-Entrepreneur Status (SNEE / Pépite ECA) and freelance Full-Stack developer (Java/Spring Boot, Python/FastAPI/Django, JS/TypeScript, React/Vue/NestJS, PHP/Laravel), I build all types of robust digital solutions — from SaaS platforms and RAG AI assistants to CI/CD pipelines and enterprise architectures.",
     },
     experience: {
       title: "Experience",
       items: [
         {
-          title: "FREELANCE FULL-STACK DEVELOPER | ",
-          company: "Self-Employed",
-          date: "Sept. 2025 - Present",
-          desc: "Design & Development: Creation of web platforms, showcase sites, and custom applications (DEBLOQUE-BTP, GELGEC, Diak-Service). Architecture & API: REST API integration, database management (MySQL, PostgreSQL), and payment systems. Deployment & SEO: Hosting and SEO optimization for customer acquisition.",
+          title: "Founder & Full-Stack Developer — MES NAISSANCES",
+          company: "Student-Entrepreneur (SNEE / Pépite ECA, Anglet)",
+          date: "2026 — Present",
+          desc: "Design and end-to-end development of a GovTech SaaS civil registry platform (Java Spring Boot, React, MySQL, Docker). Implemented JWT authentication, RBAC access control, duplicate detection, and QR-code-certified PDF birth extracts alongside business modeling and field validation.",
+          icon: "fas fa-rocket",
+        },
+        {
+          title: "Freelance Full-Stack Developer",
+          company: "Sole Proprietorship (Self-Employed)",
+          date: "Sept. 2025 — Present",
+          desc: "Design, development, and deployment of all types of custom digital solutions: SaaS platforms, business apps, e-commerce, and showcase websites (DEBLOQUE-BTP, GELGEC, KOUYATE-BTP, DIAK-SERVICE, IVO-COIFFURE, MISSIRA-IMPRIM). REST APIs, databases (MySQL, PostgreSQL), hosting (Vercel, Firebase, Render), and SEO optimization.",
           icon: "fas fa-laptop-code",
+        },
+        {
+          title: "IT Maintenance & Systems Security Assistant",
+          company: "EGITCOM",
+          date: "Jul. 2024 — Jan. 2025",
+          desc: "Assisted in developing business applications, maintained IT infrastructure and local networks, trained users on digital tools, drafted technical documentation, and implemented data security protocols.",
+          icon: "fas fa-tools",
         },
         {
           title: "Mathematics Teacher",
           company: "Lycée Privé Fatoumata Siré, Bamako",
-          date: "Jan. 2025",
-          desc: "Improved student results by 20% in one year. Implemented practical and engaging mathematics projects. Collaborated with parents to track student progress.",
+          date: "Nov. 2023 — Jun. 2024",
+          desc: "Taught high school mathematics and provided full academic follow-up. Improved student results by 20% over the year through practical projects and regular parent-teacher tracking.",
           icon: "fas fa-chalkboard-teacher",
-        },
-        {
-          title: "IT Maintenance Assistant",
-          company: "EGITCOM",
-          date: "Jan. 2024 — Jan. 2025",
-          desc: "Provided fast technical assistance to maximize client satisfaction. Trained users for effective adoption of IT tools. Implemented security protocols to protect sensitive data.",
-          icon: "fas fa-tools",
-        },
-        {
-          title: "IT Assistant",
-          company: "EGITCOM, Bamako",
-          date: "Jul. 2024 — Oct. 2024",
-          desc: "User assistance and first-level support. Installation and configuration of workstations. Awareness of good digital practices.",
-          icon: "fas fa-desktop",
         },
       ],
     },
     projects: {
       title: "Projects",
       items: [
-        /* Live projects first — easy access for recruiters */
+        /* Flagship Master 1 SIGLIS / AI / SaaS projects first */
+        {
+          title: "MES NAISSANCES — GovTech SaaS Platform",
+          desc: "Digital civil registry platform with multi-step birth declarations, JWT/RBAC security, duplicate detection, and QR-code-certified PDF extracts (SNEE / Pépite ECA).",
+          link: "View Project",
+          tags: ["Java", "Spring Boot", "React", "Docker", "MySQL"],
+          url: "coming-soon.html?id=13",
+          image:
+            "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80",
+          icon: "fas fa-landmark",
+        },
+        {
+          title: "EduCloud & MadouGPT — RAG AI Assistant",
+          desc: "Local RAG-enabled AI assistant (Open WebUI, Groq/Gemini APIs) embedded into Moodle with a FastAPI analytics microservice, PostgreSQL, and Docker Swarm orchestration.",
+          link: "View Project",
+          tags: ["Python", "FastAPI", "RAG", "Docker", "PostgreSQL"],
+          url: "coming-soon.html?id=14",
+          image:
+            "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600&q=80",
+          icon: "fas fa-robot",
+        },
+        {
+          title: "Sports-Reservation — Full-Stack & DevOps CI/CD",
+          desc: "Campus sports booking platform built with Vue.js (Vite/Vitest) and NestJS (TypeScript/Jest), containerized with Docker, automated via GitLab CI/CD, and monitored with Prometheus & Grafana.",
+          link: "View Project",
+          tags: ["Vue.js", "NestJS", "TypeScript", "Docker", "CI/CD"],
+          url: "coming-soon.html?id=15",
+          image:
+            "https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?w=600&q=80",
+          icon: "fas fa-cogs",
+        },
+        {
+          title: "Enterprise IS Architecture — Industrial Transformation",
+          desc: "Target Information Systems modeling (TOGAF / ArchiMate) and Gap Analysis integrating sovereign cloud hosting (ISO 27001 / SecNumCloud), cybersecurity, and industrial MES.",
+          link: "View Project",
+          tags: ["ArchiMate", "TOGAF", "Cloud", "DevOps"],
+          url: "coming-soon.html?id=16",
+          image:
+            "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&q=80",
+          icon: "fas fa-sitemap",
+        },
+        {
+          title: "AI Technical Search Assistant — EPTA Project",
+          desc: "Master 1 SIGLIS tutored R&D project designing a contextual AI-powered technical search assistant and chatbot for EPTA industrial documentation.",
+          link: "View Project",
+          tags: ["Python", "AI", "RAG", "FastAPI"],
+          url: "coming-soon.html?id=17",
+          image:
+            "https://images.unsplash.com/photo-1531746790731-6c087fecd65a?w=600&q=80",
+          icon: "fas fa-brain",
+        },
+        {
+          title: "LoyaLink — Property & Claims Management",
+          desc: "Collaborative Laravel web application for managing rental properties, tenants, contracts, and maintenance claims with role-based workflows.",
+          link: "View Project",
+          tags: ["PHP", "Laravel", "MySQL", "API REST"],
+          url: "coming-soon.html?id=18",
+          image:
+            "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=600&q=80",
+          icon: "fas fa-key",
+        },
+
+        /* Live deployed projects */
+        {
+          title: "Student Complaint Management",
+          desc: "Centralized platform allowing students to submit, track, and resolve complaints with full transparency and automated routing.",
+          link: "View Project",
+          tags: ["React", "Django", "Python", "MySQL"],
+          url: "https://grstiondesreclamations.web.app/",
+          image:
+            "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&q=80",
+          icon: "fas fa-comments",
+        },
+        {
+          title: "ALLSHOP Billing System",
+          desc: "Custom sales and invoicing management web application for merchants featuring PDF invoice generation and role management.",
+          link: "View Project",
+          tags: ["Vue.js", "Python", "Django", "MySQL"],
+          url: "http://madou223.pythonanywhere.com/",
+          image:
+            "https://public-files.gumroad.com/variants/tct7wl5dfwb13m2fvyte6q9hsfow/3298c3eb001bbed90f1d616da66708480096a0a1b6e81bd4f8a2d6e9b831d301",
+          icon: "fas fa-file-invoice-dollar",
+        },
         {
           title: "GELGEC BTP — Website",
           desc: "Professional showcase website for Christian Njankeu's GELGEC BTP company: services, references, and contact information.",
@@ -90,16 +172,6 @@ const translations = {
           icon: "fas fa-laptop",
         },
         {
-          title: "Student Complaint Management",
-          desc: "Centralized platform allowing students to submit, track, and resolve complaints with full transparency and automated routing.",
-          link: "View Project",
-          tags: ["React", "Django", "Python", "MySQL"],
-          url: "https://grstiondesreclamations.web.app/",
-          image:
-            "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&q=80",
-          icon: "fas fa-comments",
-        },
-        {
           title: "BTP TAMBA KOUYATE — Website (KOUYATE-BTP)",
           desc: "Professional showcase website for Tamba KOUYATE's BTP company: technical design, site supervision, services, and project portfolio in Bamako.",
           link: "View Project",
@@ -120,16 +192,17 @@ const translations = {
           icon: "fas fa-cut",
         },
         {
-          title: "missira-imprim",
-          desc: "Modern showcase website for Missira Imprim in Bamako: presentation of printing services, custom textile and promotional goodies, project gallery, quote requests, and contact information for professional printing solutions.",
+          title: "Missira-Imprim — Printing Website",
+          desc: "Modern showcase website for Missira Imprim in Bamako: printing services, custom textiles and promotional items, project gallery, quote requests, and contact.",
           link: "View Project",
           tags: ["HTML5", "CSS3", "JavaScript"],
           url: "https://missira-imprim-site--madoudiakayeteb.replit.app/",
           image:
             "https://imprimeriedumaroc.com/wp-content/uploads/2022/12/maxresdefault.jpg",
-          icon: "fas fa-cut",
+          icon: "fas fa-print",
         },
 
+        /* Additional portfolio projects */
         {
           title: "School Management Platform",
           desc: "Complete digital management platform for Lycée Fatoumata Siré Touré de Samaya and partner schools: attendance, grades, timetables, and parent-teacher communication.",
@@ -218,31 +291,47 @@ const translations = {
         {
           name: "Frontend",
           items: [
-            { name: "HTML5", icon: "fab fa-html5", color: "#e34f26" },
-            { name: "CSS3", icon: "fab fa-css3-alt", color: "#1572b6" },
-            { name: "JavaScript", icon: "fab fa-js", color: "#f7df1e" },
             { name: "React", icon: "fab fa-react", color: "#61dafb" },
+            { name: "Next.js", icon: "fas fa-layer-group", color: "#111827" },
             { name: "Vue.js", icon: "fab fa-vuejs", color: "#42b883" },
+            { name: "TypeScript", icon: "fas fa-code", color: "#3178c6" },
+            { name: "JavaScript", icon: "fab fa-js", color: "#f7df1e" },
+            { name: "Tailwind CSS", icon: "fas fa-wind", color: "#06b6d4" },
+            { name: "HTML5 / CSS3", icon: "fab fa-html5", color: "#e34f26" },
           ],
         },
         {
-          name: "Backend",
+          name: "Backend & APIs",
           items: [
+            { name: "Java", icon: "fab fa-java", color: "#ea2d2e" },
+            { name: "Spring Boot", icon: "fas fa-leaf", color: "#6db33f" },
             { name: "Python", icon: "fab fa-python", color: "#3776ab" },
+            { name: "FastAPI", icon: "fas fa-bolt", color: "#009688" },
             { name: "Django", icon: "fas fa-server", color: "#0c4b33" },
-            { name: "PHP", icon: "fab fa-php", color: "#777bb4" },
-            { name: "Laravel", icon: "fas fa-fire", color: "#ff2d20" },
+            { name: "NestJS / Node", icon: "fab fa-node-js", color: "#339933" },
+            { name: "PHP / Laravel", icon: "fab fa-laravel", color: "#ff2d20" },
+          ],
+        },
+        {
+          name: "AI & Data",
+          items: [
+            { name: "LLM / RAG", icon: "fas fa-robot", color: "#7c3aed" },
+            { name: "TensorFlow", icon: "fas fa-brain", color: "#ff6f00" },
+            { name: "scikit-learn", icon: "fas fa-chart-area", color: "#f89939" },
+            { name: "PostgreSQL", icon: "fas fa-database", color: "#336791" },
             { name: "MySQL", icon: "fas fa-database", color: "#4479a1" },
           ],
         },
         {
-          name: "Cloud & Tools",
+          name: "Cloud, DevOps & IS Architecture",
           items: [
-            { name: "Git", icon: "fab fa-git-alt", color: "#f05032" },
-            { name: "GitHub", icon: "fab fa-github", color: "#181717" },
+            { name: "Docker", icon: "fab fa-docker", color: "#2496ed" },
+            { name: "GitLab CI/CD", icon: "fab fa-gitlab", color: "#fc6d26" },
             { name: "AWS", icon: "fab fa-aws", color: "#ff9900" },
+            { name: "Prometheus & Grafana", icon: "fas fa-chart-line", color: "#e6522c" },
+            { name: "ArchiMate / TOGAF", icon: "fas fa-sitemap", color: "#2563eb" },
+            { name: "Git / GitHub", icon: "fab fa-github", color: "#181717" },
             { name: "Linux", icon: "fab fa-linux", color: "#fcc624" },
-            { name: "API REST", icon: "fas fa-plug", color: "#2563eb" },
           ],
         },
       ],
@@ -250,7 +339,7 @@ const translations = {
     contact: {
       title: "Get In Touch",
       subtitle:
-        "I'm currently looking for an apprenticeship in AI Development or Information Systems Architecture. Whether you have an opportunity or just want to say hi, feel free to reach out!",
+        "Master 1 SIGLIS student at UPPA (Anglet) after an AI Master 1, I am seeking a 3-to-5-month internship (April – August 2027) in Full-Stack Development, AI/Data, Cloud/DevOps, IT Project Management, or IS Architecture. Feel free to reach out!",
       email: "Send an Email",
       linkedin: "LinkedIn",
     },
@@ -270,53 +359,135 @@ const translations = {
     },
     hero: {
       greeting: "Bonjour, je suis Madou Diakayeteba",
-      title: "Développeur Full-Stack & Étudiant Master IA",
+      title: "Développeur Full-Stack · IA · Cloud/DevOps & Architecture SI",
       location: "Anglet (64), France",
       cta_contact: "Me Contacter",
       cta_work: "Voir mes Projets",
     },
     about: {
       title: "À Propos",
-      p1: "Étudiant en Master 1 à l'Université de Pau et des Pays de l'Adour (UPPA), je suis à la recherche d'une alternance de 24 mois en développement logiciel, ingénierie de données ou DevOps. Rythme : 2 à 3 sem. Entreprise / 2 à 3 sem. École",
-      p2: "Développeur Full-Stack expérimenté (Python/Django, PHP/Laravel, JS/TypeScript, React/Next.js) et cofondateur de la startup AnWKa IT Solutions, je conçois des solutions numériques robustes, évolutives et adaptées aux enjeux métiers. Mon approche allie rigueur d'ingénierie, agilité et sens de l'optimisation.",
+      p1: "Étudiant en Master 1 SIGLIS (Systèmes d'Information, Génie Logiciel et Ingénierie des Systèmes) à l'Université de Pau et des Pays de l'Adour (UPPA — Anglet) après un Master 1 en Intelligence Artificielle et une formation Cloud AWS, je recherche un stage de 3 à 5 mois (avril – août 2027) en Développement Full-Stack, IA/Data, Cloud/DevOps, Gestion de projet IT ou Architecture SI.",
+      p2: "Titulaire du Statut National d'Étudiant Entrepreneur (SNEE / Pépite ECA) et développeur Full-Stack freelance (Java/Spring Boot, Python/FastAPI/Django, JS/TypeScript, React/Vue/NestJS, PHP/Laravel), je conçois tous types de solutions numériques robustes : plateformes SaaS, assistants IA RAG, pipelines CI/CD et architectures d'entreprise.",
     },
     experience: {
       title: "Expérience",
       items: [
         {
-          title: "DÉVELOPPEUR FULL-STACK FREELANCE ",
-          company: "Auto-Entrepreneur",
-          date: "Sept. 2025 - Présent",
-          desc: "Conception & Développement : Création de plateformes web, vitrines et applications sur-mesure (DEBLOQUE-BTP, GELGEC, Diak-Service).  Architecture & API : Intégration d'APIs REST, gestion de bases de données (MySQL, PostgreSQL) et systèmes de paiement.  Déploiement & SEO : Hébergement et optimisation du référencement naturel pour l'acquisition client.",
+          title: "Fondateur & Développeur Full-Stack — MES NAISSANCES",
+          company: "Étudiant-Entrepreneur (SNEE / Pépite ECA, Anglet)",
+          date: "2026 — Présent",
+          desc: "Conception et développement de bout en bout d'une plateforme SaaS GovTech de gestion d'état civil (Java Spring Boot, React, MySQL, Docker). Authentification JWT, contrôle d'accès RBAC, détection de doublons, génération d'actes PDF certifiés par QR code et validation métier sur le terrain.",
+          icon: "fas fa-rocket",
+        },
+        {
+          title: "Développeur Full-Stack Freelance",
+          company: "Entreprise Individuelle (Indépendant)",
+          date: "Sept. 2025 — Présent",
+          desc: "Conception, développement et mise en production de tous types de solutions numériques sur-mesure : plateformes SaaS, applications métiers, e-commerce et sites vitrines (DEBLOQUE-BTP, GELGEC, KOUYATE-BTP, DIAK-SERVICE, IVO-COIFFURE, MISSIRA-IMPRIM). APIs REST, bases de données (MySQL, PostgreSQL), déploiement (Vercel, Firebase, Render) et SEO.",
           icon: "fas fa-laptop-code",
+        },
+        {
+          title: "Assistant Maintenance & Sécurité des Systèmes",
+          company: "EGITCOM",
+          date: "Juil. 2024 — Janv. 2025",
+          desc: "Assistance au développement d'applications métiers, maintenance du parc informatique et des réseaux locaux, formation des utilisateurs aux outils numériques, rédaction de documentations techniques et mise en place de protocoles de sécurité.",
+          icon: "fas fa-tools",
         },
         {
           title: "Enseignant de Mathématiques",
           company: "Lycée Privé Fatoumata Siré, Bamako",
-          date: "Janv. 2025",
-          desc: "Amélioration des résultats des élèves de 20% en un an. Mise en place de projets mathématiques pratiques et engageants. Collaboration avec les parents pour suivre les progrès des élèves.",
+          date: "Nov. 2023 — Juin 2024",
+          desc: "Dispense de cours de mathématiques niveau Lycée et suivi pédagogique complet. Amélioration des résultats des élèves de 20 % sur l'année grâce à des projets pratiques et un suivi régulier avec les parents.",
           icon: "fas fa-chalkboard-teacher",
-        },
-        {
-          title: "Assistant Maintenance Informatique",
-          company: "EGITCOM",
-          date: "Janv. 2024 — Janv. 2025",
-          desc: "Assistance technique rapide pour maximiser la satisfaction client. Formation des utilisateurs pour une adoption efficace des outils informatiques. Mise en place de protocoles de sécurité pour protéger les données sensibles.",
-          icon: "fas fa-tools",
-        },
-        {
-          title: "Assistant Informatique",
-          company: "EGITCOM, Bamako",
-          date: "Juil. 2024 — Oct. 2024",
-          desc: "Assistance utilisateurs et support de premier niveau. Installation et configuration de postes de travail. Sensibilisation aux bonnes pratiques numériques.",
-          icon: "fas fa-desktop",
         },
       ],
     },
     projects: {
       title: "Projets",
       items: [
-        /* Projets en ligne en premier — visibilité pour les recruteurs */
+        /* Projets phares M1 SIGLIS / IA / DevOps / SaaS en tête */
+        {
+          title: "MES NAISSANCES — Plateforme SaaS GovTech",
+          desc: "Plateforme numérique de gestion d'état civil avec déclarations multi-étapes, sécurité JWT/RBAC, détection de doublons et génération d'actes PDF certifiés par QR code (SNEE / Pépite ECA).",
+          link: "Voir le Projet",
+          tags: ["Java", "Spring Boot", "React", "Docker", "MySQL"],
+          url: "coming-soon.html?id=13",
+          image:
+            "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80",
+          icon: "fas fa-landmark",
+        },
+        {
+          title: "EduCloud & MadouGPT — Assistant IA RAG",
+          desc: "Intégration d'un assistant IA RAG local (Open WebUI, APIs Groq/Gemini) dans Moodle avec microservice analytique FastAPI, PostgreSQL et orchestration Docker Swarm.",
+          link: "Voir le Projet",
+          tags: ["Python", "FastAPI", "RAG", "Docker", "PostgreSQL"],
+          url: "coming-soon.html?id=14",
+          image:
+            "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600&q=80",
+          icon: "fas fa-robot",
+        },
+        {
+          title: "Sports-Reservation — Full-Stack & DevOps CI/CD",
+          desc: "Application campus de réservation sportive en Vue.js (Vite/Vitest) et NestJS (TypeScript/Jest), conteneurisée sous Docker, automatisée via GitLab CI/CD et supervisée par Prometheus & Grafana.",
+          link: "Voir le Projet",
+          tags: ["Vue.js", "NestJS", "TypeScript", "Docker", "CI/CD"],
+          url: "coming-soon.html?id=15",
+          image:
+            "https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?w=600&q=80",
+          icon: "fas fa-cogs",
+        },
+        {
+          title: "Architecture SI — Transformation Industrielle",
+          desc: "Modélisation d'architecture d'entreprise cible (TOGAF / ArchiMate) et analyse d'écarts (Gap Analysis) intégrant Cloud souverain (ISO 27001 / SecNumCloud), cybersécurité et MES industriel.",
+          link: "Voir le Projet",
+          tags: ["ArchiMate", "TOGAF", "Cloud", "DevOps"],
+          url: "coming-soon.html?id=16",
+          image:
+            "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&q=80",
+          icon: "fas fa-sitemap",
+        },
+        {
+          title: "Assistant de Recherche Technique IA — EPTA",
+          desc: "Projet tutoré M1 SIGLIS (UPPA) visant à concevoir un assistant de recherche technique contextuel et chatbot IA pour la documentation industrielle d'EPTA.",
+          link: "Voir le Projet",
+          tags: ["Python", "IA", "RAG", "FastAPI"],
+          url: "coming-soon.html?id=17",
+          image:
+            "https://images.unsplash.com/photo-1531746790731-6c087fecd65a?w=600&q=80",
+          icon: "fas fa-brain",
+        },
+        {
+          title: "LoyaLink — Gestion Immobilière & Réclamations",
+          desc: "Application collaborative Laravel de gestion locative, suivi des contrats et traitement des réclamations entre propriétaires et locataires.",
+          link: "Voir le Projet",
+          tags: ["PHP", "Laravel", "MySQL", "API REST"],
+          url: "coming-soon.html?id=18",
+          image:
+            "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=600&q=80",
+          icon: "fas fa-key",
+        },
+
+        /* Projets déployés en ligne */
+        {
+          title: "Gestion des Réclamations Étudiants",
+          desc: "Plateforme centralisée permettant aux étudiants de soumettre, suivre et résoudre leurs réclamations avec transparence et routage automatisé.",
+          link: "Voir le Projet",
+          tags: ["React", "Django", "Python", "MySQL"],
+          url: "https://grstiondesreclamations.web.app/",
+          image:
+            "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&q=80",
+          icon: "fas fa-comments",
+        },
+        {
+          title: "ALLSHOP FACTURATION",
+          desc: "Application web de gestion des ventes et facturation sur-mesure pour les commerçants (génération de PDF, gestion des rôles).",
+          link: "Voir le Projet",
+          tags: ["Vue.js", "Python", "Django", "MySQL"],
+          url: "http://madou223.pythonanywhere.com/",
+          image:
+            "https://public-files.gumroad.com/variants/tct7wl5dfwb13m2fvyte6q9hsfow/3298c3eb001bbed90f1d616da66708480096a0a1b6e81bd4f8a2d6e9b831d301",
+          icon: "fas fa-file-invoice-dollar",
+        },
         {
           title: "GELGEC BTP — Vitrine",
           desc: "Site vitrine professionnel pour l'entreprise BTP de Christian Njankeu : services, références et informations de contact.",
@@ -348,18 +519,7 @@ const translations = {
           icon: "fas fa-laptop",
         },
         {
-          title: "Gestion des Réclamations Étudiants",
-          desc: "Plateforme centralisée permettant aux étudiants de soumettre, suivre et résoudre leurs réclamations avec transparence et routage automatisé.",
-          link: "Voir le Projet",
-          tags: ["React", "Django", "Python", "MySQL"],
-          url: "https://grstiondesreclamations.web.app/",
-          image:
-            "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&q=80",
-          icon: "fas fa-comments",
-        },
-        // KOUYATE-BTP en 5e position pour donner de la visibilité à ce projet clé, même s'il est en ligne depuis peu — c'est un projet important pour moi et je veux m'assurer qu'il est vu par les recruteurs qui visitent la section projets avant de scroller vers les projets à venir.
-        {
-          title: "KOUYATE-BTP — SiteVitrine (KOUYATE-BTP)",
+          title: "KOUYATE-BTP — Site Vitrine",
           desc: "Site vitrine pour KOUYATE-BTP : conception technique, supervision de chantiers, services, réalisations et contact à Bamako.",
           link: "Voir le Projet",
           tags: ["HTML5", "CSS3", "JavaScript"],
@@ -378,6 +538,18 @@ const translations = {
             "https://images.unsplash.com/photo-1560066984-138dadb4c035?w=600&q=80",
           icon: "fas fa-cut",
         },
+        {
+          title: "Missira-Imprim — Imprimerie & Goodies",
+          desc: "Site vitrine moderne pour Missira Imprim à Bamako : présentation des services d'impression, textile personnalisé et goodies promotionnels, galerie de projets, demandes de devis et contact.",
+          link: "Voir le Projet",
+          tags: ["HTML5", "CSS3", "JavaScript"],
+          url: "https://missira-imprim-site--madoudiakayeteb.replit.app/",
+          image:
+            "https://imprimeriedumaroc.com/wp-content/uploads/2022/12/maxresdefault.jpg",
+          icon: "fas fa-print",
+        },
+
+        /* Autres projets applicatifs & IA */
         {
           title: "Plateforme de Gestion Scolaire",
           desc: "Plateforme de gestion complète pour le Lycée Fatoumata Siré Touré de Samaya et tout établissement partenaire : présences, notes, emplois du temps et communication parents-enseignants.",
@@ -419,7 +591,7 @@ const translations = {
           icon: "fas fa-plane",
         },
         {
-          title: "PharmaShop — Gestion Pharmacie (PHARMASHOP)",
+          title: "PharmaShop — Gestion Pharmacie",
           desc: "Application complète de gestion de pharmacie : stocks, ventes, ordonnances et tableau de bord de reporting en temps réel.",
           link: "Voir le Projet",
           tags: ["PHP", "Laravel", "Vue.js", "MySQL"],
@@ -458,27 +630,6 @@ const translations = {
             "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=600&q=80",
           icon: "fas fa-book-open",
         },
-        {
-          title: "ALLSHOP FACTURATION",
-          desc: "Application de gestion des ventes pour les commerçants ",
-          link: "Voir le Projet",
-          tags: ["Vue.js", "PYTHON", "DJANGO", "MySQL"],
-          url: "http://madou223.pythonanywhere.com/",
-          image:
-            "https://public-files.gumroad.com/variants/tct7wl5dfwb13m2fvyte6q9hsfow/3298c3eb001bbed90f1d616da66708480096a0a1b6e81bd4f8a2d6e9b831d301",
-          icon: "fas fa-book-open",
-        },
-
-        {
-          title: "missira-imprim",
-          desc: "Site vitrine moderne pour Missira Imprim à Bamako : présentation des services d \ impression, textile personnalisé et goodies promotionnels, galerie de projets, demandes de devis et informations de contact pour des solutions d\ impression professionnelles.",
-          link: "View Project",
-          tags: ["HTML5", "CSS3", "JavaScript"],
-          url: "https://missira-imprim-site--madoudiakayeteb.replit.app/",
-          image:
-            "https://imprimeriedumaroc.com/wp-content/uploads/2022/12/maxresdefault.jpg",
-          icon: "fas fa-cut",
-        },
       ],
     },
     stack: {
@@ -487,31 +638,47 @@ const translations = {
         {
           name: "Frontend",
           items: [
-            { name: "HTML5", icon: "fab fa-html5", color: "#e34f26" },
-            { name: "CSS3", icon: "fab fa-css3-alt", color: "#1572b6" },
-            { name: "JavaScript", icon: "fab fa-js", color: "#f7df1e" },
             { name: "React", icon: "fab fa-react", color: "#61dafb" },
+            { name: "Next.js", icon: "fas fa-layer-group", color: "#111827" },
             { name: "Vue.js", icon: "fab fa-vuejs", color: "#42b883" },
+            { name: "TypeScript", icon: "fas fa-code", color: "#3178c6" },
+            { name: "JavaScript", icon: "fab fa-js", color: "#f7df1e" },
+            { name: "Tailwind CSS", icon: "fas fa-wind", color: "#06b6d4" },
+            { name: "HTML5 / CSS3", icon: "fab fa-html5", color: "#e34f26" },
           ],
         },
         {
-          name: "Backend",
+          name: "Backend & APIs",
           items: [
+            { name: "Java", icon: "fab fa-java", color: "#ea2d2e" },
+            { name: "Spring Boot", icon: "fas fa-leaf", color: "#6db33f" },
             { name: "Python", icon: "fab fa-python", color: "#3776ab" },
+            { name: "FastAPI", icon: "fas fa-bolt", color: "#009688" },
             { name: "Django", icon: "fas fa-server", color: "#0c4b33" },
-            { name: "PHP", icon: "fab fa-php", color: "#777bb4" },
-            { name: "Laravel", icon: "fas fa-fire", color: "#ff2d20" },
+            { name: "NestJS / Node", icon: "fab fa-node-js", color: "#339933" },
+            { name: "PHP / Laravel", icon: "fab fa-laravel", color: "#ff2d20" },
+          ],
+        },
+        {
+          name: "IA & Data",
+          items: [
+            { name: "LLM / RAG", icon: "fas fa-robot", color: "#7c3aed" },
+            { name: "TensorFlow", icon: "fas fa-brain", color: "#ff6f00" },
+            { name: "scikit-learn", icon: "fas fa-chart-area", color: "#f89939" },
+            { name: "PostgreSQL", icon: "fas fa-database", color: "#336791" },
             { name: "MySQL", icon: "fas fa-database", color: "#4479a1" },
           ],
         },
         {
-          name: "Cloud & Outils",
+          name: "Cloud, DevOps & Architecture SI",
           items: [
-            { name: "Git", icon: "fab fa-git-alt", color: "#f05032" },
-            { name: "GitHub", icon: "fab fa-github", color: "#181717" },
+            { name: "Docker", icon: "fab fa-docker", color: "#2496ed" },
+            { name: "GitLab CI/CD", icon: "fab fa-gitlab", color: "#fc6d26" },
             { name: "AWS", icon: "fab fa-aws", color: "#ff9900" },
+            { name: "Prometheus & Grafana", icon: "fas fa-chart-line", color: "#e6522c" },
+            { name: "ArchiMate / TOGAF", icon: "fas fa-sitemap", color: "#2563eb" },
+            { name: "Git / GitHub", icon: "fab fa-github", color: "#181717" },
             { name: "Linux", icon: "fab fa-linux", color: "#fcc624" },
-            { name: "API REST", icon: "fas fa-plug", color: "#0d43b8" },
           ],
         },
       ],
@@ -519,7 +686,7 @@ const translations = {
     contact: {
       title: "Me Contacter",
       subtitle:
-        "Admis en Master 1 SIGLIS à l'UPPA, je suis actuellement à la recherche d'une alternance de 24 mois en développement Full-Stack, ingénierie logicielle ou IA. N'hésitez pas à me contacter !",
+        "Étudiant en Master 1 SIGLIS à l'UPPA (Anglet) après un Master 1 en IA, je recherche un stage de 3 à 5 mois (avril – août 2027) en Développement Full-Stack, IA/Data, Cloud/DevOps, Gestion de projet IT ou Architecture SI. N'hésitez pas à me contacter !",
       email: "Envoyer un Email",
       linkedin: "LinkedIn",
     },
@@ -533,45 +700,71 @@ const translations = {
    Tag icon lookup
    ============================================================ */
 const tagIconMap = {
-  'html5':      'fab fa-html5',
-  'css3':       'fab fa-css3-alt',
-  'javascript': 'fab fa-js',
-  'vue.js':     'fab fa-vuejs',
-  'react':      'fab fa-react',
-  'python':     'fab fa-python',
-  'api rest':   'fas fa-plug',
-  'responsive': 'fas fa-mobile-alt',
-  'node.js':    'fab fa-node-js',
-  'mysql':      'fas fa-database',
-  'php':        'fab fa-php',
-  'laravel':    'fas fa-fire',
-  'django':     'fas fa-server',
-  'saas':       'fas fa-cloud',
-  'tensorflow': 'fas fa-brain',
-  'opencv':     'fas fa-eye',
-  'ai':         'fas fa-robot',
-  'ia':         'fas fa-robot'
+  'html5':       'fab fa-html5',
+  'css3':        'fab fa-css3-alt',
+  'javascript':  'fab fa-js',
+  'typescript':  'fas fa-code',
+  'vue.js':      'fab fa-vuejs',
+  'react':       'fab fa-react',
+  'java':        'fab fa-java',
+  'spring boot': 'fas fa-leaf',
+  'python':      'fab fa-python',
+  'fastapi':     'fas fa-bolt',
+  'nestjs':      'fas fa-server',
+  'api rest':    'fas fa-plug',
+  'responsive':  'fas fa-mobile-alt',
+  'node.js':     'fab fa-node-js',
+  'mysql':       'fas fa-database',
+  'postgresql':  'fas fa-database',
+  'php':         'fab fa-php',
+  'laravel':     'fab fa-laravel',
+  'django':      'fas fa-server',
+  'saas':        'fas fa-cloud',
+  'cloud':       'fas fa-cloud',
+  'docker':      'fab fa-docker',
+  'ci/cd':       'fab fa-gitlab',
+  'devops':      'fas fa-cogs',
+  'archimate':   'fas fa-sitemap',
+  'togaf':       'fas fa-project-diagram',
+  'tensorflow':  'fas fa-brain',
+  'opencv':      'fas fa-eye',
+  'rag':         'fas fa-robot',
+  'ai':          'fas fa-robot',
+  'ia':          'fas fa-robot'
 };
 
 const tagColorMap = {
-  'html5':      '#e34f26',
-  'css3':       '#1572b6',
-  'javascript': '#f0b429',
-  'vue.js':     '#42b883',
-  'react':      '#00d8ff',
-  'python':     '#3776ab',
-  'api rest':   '#2563eb',
-  'responsive': '#10b981',
-  'node.js':    '#339933',
-  'mysql':      '#4479a1',
-  'php':        '#8892c8',
-  'laravel':    '#ff2d20',
-  'django':     '#0da574',
-  'saas':       '#6366f1',
-  'tensorflow': '#ff6f00',
-  'opencv':     '#5c3ee8',
-  'ai':         '#7c3aed',
-  'ia':         '#7c3aed'
+  'html5':       '#e34f26',
+  'css3':        '#1572b6',
+  'javascript':  '#f0b429',
+  'typescript':  '#3178c6',
+  'vue.js':      '#42b883',
+  'react':       '#00d8ff',
+  'java':        '#ea2d2e',
+  'spring boot': '#6db33f',
+  'python':      '#3776ab',
+  'fastapi':     '#009688',
+  'nestjs':      '#e0234e',
+  'api rest':    '#2563eb',
+  'responsive':  '#10b981',
+  'node.js':     '#339933',
+  'mysql':       '#4479a1',
+  'postgresql':  '#336791',
+  'php':         '#8892c8',
+  'laravel':     '#ff2d20',
+  'django':      '#0da574',
+  'saas':        '#6366f1',
+  'cloud':       '#0284c7',
+  'docker':      '#2496ed',
+  'ci/cd':       '#fc6d26',
+  'devops':      '#0d9488',
+  'archimate':   '#2563eb',
+  'togaf':       '#1e40af',
+  'tensorflow':  '#ff6f00',
+  'opencv':      '#5c3ee8',
+  'rag':         '#7c3aed',
+  'ai':          '#7c3aed',
+  'ia':          '#7c3aed'
 };
 
 function getTagIcon(tag)  { return tagIconMap[tag.toLowerCase()]  || 'fas fa-code';    }
@@ -671,18 +864,18 @@ function initFloatingIcons() {
   if (!container) return;
 
   const icons = [
-    { cls: 'fab fa-html5',    color: '#e34f26' },
-    { cls: 'fab fa-css3-alt', color: '#1572b6' },
-    { cls: 'fab fa-js',       color: '#f7df1e' },
+    { cls: 'fab fa-java',     color: '#ea2d2e' },
+    { cls: 'fab fa-docker',   color: '#2496ed' },
     { cls: 'fab fa-python',   color: '#3776ab' },
     { cls: 'fab fa-react',    color: '#61dafb' },
-    { cls: 'fab fa-github',   color: '#181717' },
-    { cls: 'fab fa-git-alt',  color: '#f05032' },
-    { cls: 'fas fa-database', color: '#4479a1' },
-    { cls: 'fab fa-aws',      color: '#ff9900' },
     { cls: 'fab fa-vuejs',    color: '#42b883' },
+    { cls: 'fab fa-gitlab',   color: '#fc6d26' },
+    { cls: 'fab fa-aws',      color: '#ff9900' },
+    { cls: 'fas fa-database', color: '#336791' },
+    { cls: 'fab fa-js',       color: '#f7df1e' },
     { cls: 'fab fa-php',      color: '#777bb4' },
-    { cls: 'fab fa-linux',    color: '#fcc624' }
+    { cls: 'fab fa-linux',    color: '#fcc624' },
+    { cls: 'fas fa-robot',    color: '#7c3aed' }
   ];
 
   function spawnIcon() {
@@ -873,11 +1066,7 @@ function initLangSwitcher() {
 }
 
 /* ============================================================
-   DOMContentLoaded — Initialization order per spec:
-     1. Initialize all UI components
-     2. Create dynamic elements with initial language values
-     3. Apply language system
-     4. Set up event listeners (already done above via init fns)
+   DOMContentLoaded
    ============================================================ */
 document.addEventListener('DOMContentLoaded', () => {
 
