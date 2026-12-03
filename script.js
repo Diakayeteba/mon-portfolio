@@ -580,7 +580,16 @@ const translations = {
         },
 
         /* 2. Projets récents M1 SIGLIS / IA / DevOps / SaaS (fiches détaillées) */
-        
+        {
+          title: "MES NAISSANCES — Plateforme SaaS GovTech",
+          desc: "Plateforme numérique de gestion d'état civil avec déclarations multi-étapes, sécurité JWT/RBAC, détection de doublons et génération d'actes PDF certifiés par QR code (SNEE / Pépite ECA).",
+          link: "Voir la fiche projet",
+          tags: ["Java", "Spring Boot", "React", "Docker", "MySQL"],
+          url: "coming-soon.html?id=13",
+          image:
+            "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80",
+          icon: "fas fa-landmark",
+        },
         {
           title: "EduCloud & MadouGPT — Assistant IA RAG",
           desc: "Intégration d'un assistant IA RAG local (Open WebUI, APIs Groq/Gemini) dans Moodle avec microservice analytique FastAPI, PostgreSQL et orchestration Docker Swarm.",
