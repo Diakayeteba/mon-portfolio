@@ -29,6 +29,7 @@
       <ul class="nav-links">
         <li><a href="#about" data-i18n="nav.about"></a></li>
         <li><a href="#experience" data-i18n="nav.experience"></a></li>
+        <li><a href="#education" data-i18n="nav.education"></a></li>
         <li><a href="#projects" data-i18n="nav.projects"></a></li>
         <li><a href="#stack" data-i18n="nav.stack"></a></li>
         <li><a href="#contact" data-i18n="nav.contact"></a></li>
@@ -55,6 +56,10 @@
         <div class="hero-cta">
           <a href="#contact" class="btn btn-primary" data-i18n="hero.cta_contact"></a>
           <a href="#projects" class="btn btn-secondary" data-i18n="hero.cta_work"></a>
+          <a href="CV_Madou_Diakayeteba.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            <i class="fas fa-file-pdf"></i>
+            <span data-i18n="hero.cta_cv"></span>
+          </a>
         </div>
       </div>
     </div>
@@ -71,17 +76,31 @@
           <h2 data-i18n="about.title"></h2>
           <p data-i18n="about.p1"></p>
           <p data-i18n="about.p2"></p>
+          <div style="margin: 1.2rem 0;">
+            <a href="CV_Madou_Diakayeteba.pdf" download="CV_Madou_Diakayeteba.pdf" class="btn btn-primary">
+              <i class="fas fa-download"></i>
+              <span data-i18n="about.download_cv"></span>
+            </a>
+          </div>
           <div class="social-links">
-            <a href="https://www.linkedin.com/in/madou-diakayeteba-919b662bb" target="_blank" rel="noopener noreferrer"
+            <a href="https://www.linkedin.com/in/madou-diakayeteba-919b662bb/" target="_blank" rel="noopener noreferrer"
               class="social-link" aria-label="LinkedIn">
               <i class="fab fa-linkedin"></i>
-            </a>
-            <a href="mailto:madoudiakayeteba@gmail.com" class="social-link" aria-label="Email">
-              <i class="fas fa-envelope"></i>
             </a>
             <a href="https://github.com/Diakayeteba" target="_blank" rel="noopener noreferrer" class="social-link"
               aria-label="GitHub">
               <i class="fab fa-github"></i>
+            </a>
+            <a href="https://www.youtube.com/@CodeWithMadou" target="_blank" rel="noopener noreferrer"
+              class="social-link" aria-label="YouTube Code with Madou">
+              <i class="fab fa-youtube"></i>
+            </a>
+            <a href="https://wa.me/33759159183" target="_blank" rel="noopener noreferrer" class="social-link"
+              aria-label="WhatsApp">
+              <i class="fab fa-whatsapp"></i>
+            </a>
+            <a href="mailto:madoudiakayeteba@gmail.com" class="social-link" aria-label="Email">
+              <i class="fas fa-envelope"></i>
             </a>
           </div>
         </div>
@@ -94,6 +113,14 @@
     <div class="container">
       <h2 class="section-title fade-up" data-i18n="experience.title"></h2>
       <div class="timeline" id="timeline"></div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION / FORMATIONS ===== -->
+  <section class="experience" id="education">
+    <div class="container">
+      <h2 class="section-title fade-up" data-i18n="education.title"></h2>
+      <div class="timeline" id="educationTimeline"></div>
     </div>
   </section>
 
@@ -118,15 +145,64 @@
     <div class="container contact-container">
       <h2 class="section-title fade-up" data-i18n="contact.title"></h2>
       <p class="contact-subtitle fade-up" data-i18n="contact.subtitle"></p>
+
+      <!-- Coordonnées directes -->
+      <div class="fade-up"
+        style="display:flex; flex-wrap:wrap; justify-content:center; gap:1.2rem 2rem; margin:1.8rem 0;">
+        <a href="tel:+33759159183"
+          style="display:inline-flex; align-items:center; gap:0.5rem; color:inherit; font-weight:500;">
+          <i class="fas fa-phone" style="color:var(--primary);"></i>
+          <span>07 59 15 91 83</span>
+        </a>
+        <a href="https://wa.me/33759159183" target="_blank" rel="noopener noreferrer"
+          style="display:inline-flex; align-items:center; gap:0.5rem; color:inherit; font-weight:500;">
+          <i class="fab fa-whatsapp" style="color:#25D366;"></i>
+          <span>WhatsApp (07 59 15 91 83)</span>
+        </a>
+        <a href="mailto:madoudiakayeteba@gmail.com"
+          style="display:inline-flex; align-items:center; gap:0.5rem; color:inherit; font-weight:500;">
+          <i class="fas fa-envelope" style="color:var(--primary);"></i>
+          <span>madoudiakayeteba@gmail.com</span>
+        </a>
+        <span style="display:inline-flex; align-items:center; gap:0.5rem; font-weight:500;">
+          <i class="fas fa-map-marker-alt" style="color:var(--primary);"></i>
+          <span data-i18n="contact.location"></span>
+        </span>
+      </div>
+
+      <!-- Actions principales -->
       <div class="contact-cta fade-up">
         <a href="mailto:madoudiakayeteba@gmail.com" class="btn btn-primary">
           <i class="fas fa-envelope"></i>
           <span data-i18n="contact.email"></span>
         </a>
-        <a href="https://www.linkedin.com/in/madou-diakayeteba-919b662bb" target="_blank" rel="noopener noreferrer"
-          class="btn btn-secondary">
-          <i class="fab fa-linkedin"></i>
-          <span data-i18n="contact.linkedin"></span>
+        <a href="https://wa.me/33759159183" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+          <i class="fab fa-whatsapp"></i>
+          <span data-i18n="contact.whatsapp"></span>
+        </a>
+        <a href="CV_Madou_Diakayeteba.pdf" download="CV_Madou_Diakayeteba.pdf" class="btn btn-secondary">
+          <i class="fas fa-file-pdf"></i>
+          <span data-i18n="contact.cv"></span>
+        </a>
+      </div>
+
+      <!-- Réseaux sociaux avec logos -->
+      <div class="social-links fade-up" style="justify-content:center; margin-top:2rem; flex-wrap:wrap; gap:1rem;">
+        <a href="https://www.youtube.com/@CodeWithMadou" target="_blank" rel="noopener noreferrer" class="social-link"
+          aria-label="YouTube — Code with Madou" title="YouTube — Code with Madou">
+          <i class="fab fa-youtube" style="color:#FF0000;"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/madou-diakayeteba-919b662bb/" target="_blank" rel="noopener noreferrer"
+          class="social-link" aria-label="LinkedIn" title="LinkedIn">
+          <i class="fab fa-linkedin" style="color:#0A66C2;"></i>
+        </a>
+        <a href="https://github.com/Diakayeteba" target="_blank" rel="noopener noreferrer" class="social-link"
+          aria-label="GitHub" title="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <!-- Remplace # par ton lien Discord (ex: https://discord.com/users/TON_ID ou lien serveur) -->
+        <a href="#" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Discord" title="Discord">
+          <i class="fab fa-discord" style="color:#5865F2;"></i>
         </a>
       </div>
     </div>

@@ -725,23 +725,23 @@
       },
       stack: ['React','Django','Python','MySQL','REST API']
     },
-    13: {
+   13: {
       icon: 'fas fa-landmark',
-      category: { fr:'GovTech / SaaS (SNEE)', en:'GovTech / SaaS (SNEE)' },
-      deploy:   { fr:'Prototype actif (2026)', en:'Active Prototype (2026)' },
-      status:   { fr:'Prototype fonctionnel — Pépite ECA', en:'Working Prototype — Pépite ECA' },
+      category: { fr: 'GovTech / SaaS (SNEE)', en: 'GovTech / SaaS (SNEE)' },
+      deploy: { fr: 'Déploiement Cloud prévu (2027)', en: 'Cloud Release Planned (2027)' },
+      status: { fr: 'Prototype fonctionnel (local) — Pépite ECA', en: 'Working Prototype (local) — Pépite ECA' },
       progress: 75,
-      title:    { fr:'MES NAISSANCES — Plateforme SaaS GovTech', en:'MES NAISSANCES — GovTech SaaS Platform' },
-      tagline:  {
+      title: { fr: 'MES NAISSANCES — Plateforme SaaS GovTech', en: 'MES NAISSANCES — GovTech SaaS Platform' },
+      tagline: {
         fr: "Modernisation numérique des registres d'état civil : fiabilité des données, zéro doublon et actes certifiés par QR code.",
         en: "Digital modernization of civil registries: reliable records, zero duplicates, and QR-code-certified certificates."
       },
       desc: {
-        fr: "Développé dans le cadre du Statut National d'Étudiant Entrepreneur (SNEE / Pépite ECA à Anglet) et co-construit avec des agents d'état civil, MES NAISSANCES digitalise l'ensemble du cycle de vie des déclarations de naissance afin de remplacer les registres papier vulnérables par une plateforme sécurisée, traçable et conteneurisée.",
-        en: "Built under the French National Student-Entrepreneur Status (SNEE / Pépite ECA in Anglet) and validated with municipal civil registry officers, MES NAISSANCES digitizes the complete lifecycle of birth declarations to replace vulnerable paper registries with a secure, traceable, containerized platform."
+        fr: "Développé dans le cadre du Statut National d'Étudiant Entrepreneur (SNEE / Pépite ECA à Anglet) et co-construit avec des agents d'état civil, MES NAISSANCES digitalise l'ensemble du cycle de vie des déclarations de naissance afin de remplacer les registres papier vulnérables par une plateforme sécurisée, traçable et conteneurisée. Une démonstration en direct est disponible sur demande.",
+        en: "Built under the French National Student-Entrepreneur Status (SNEE / Pépite ECA in Anglet) and validated with municipal civil registry officers, MES NAISSANCES digitizes the complete lifecycle of birth declarations to replace vulnerable paper registries with a secure, traceable, containerized platform. Live demo available on request."
       },
       features: {
-        fr:[
+        fr: [
           "Formulaires multi-étapes de déclaration et validation des actes de naissance",
           "Authentification sécurisée JWT et contrôle d'accès par rôles (RBAC)",
           "Algorithme de détection automatique de doublons avant enregistrement",
@@ -749,7 +749,7 @@
           "Architecture conteneurisée prête pour le déploiement (Docker / MySQL)",
           "Modèle économique et stratégie de déploiement accompagnés par Pépite ECA"
         ],
-        en:[
+        en: [
           "Multi-step birth declaration and verification workflows",
           "Secure JWT authentication and Role-Based Access Control (RBAC)",
           "Automatic duplicate detection prior to official registration",
@@ -758,32 +758,32 @@
           "Business model and rollout strategy mentored through Pépite ECA"
         ]
       },
-      stack: ['Java','Spring Boot','React','MySQL','Docker','JWT','REST API']
+      stack: ['Java', 'Spring Boot', 'React', 'MySQL', 'Docker', 'JWT', 'REST API']
     },
     14: {
       icon: 'fas fa-robot',
-      category: { fr:'IA / RAG / Cloud', en:'AI / RAG / Cloud' },
-      deploy:   { fr:'Réalisé (Nov. 2026)', en:'Completed (Nov. 2026)' },
-      status:   { fr:'Déployé (Projet M1 SIGLIS)', en:'Deployed (Master 1 SIGLIS)' },
-      progress: 100,
-      title:    { fr:'EduCloud & MadouGPT — Assistant IA RAG', en:'EduCloud & MadouGPT — RAG AI Assistant' },
-      tagline:  {
+      category: { fr: 'IA / RAG / Cloud', en: 'AI / RAG / Cloud' },
+      deploy: { fr: 'Hébergement public en cours', en: 'Public Hosting in Progress' },
+      status: { fr: 'Code finalisé (local Docker Swarm) — Démo sur demande', en: 'Code Complete (local Docker Swarm) — Demo on Request' },
+      progress: 90,
+      title: { fr: 'EduCloud & MadouGPT — Assistant IA RAG', en: 'EduCloud & MadouGPT — RAG AI Assistant' },
+      tagline: {
         fr: "Assistant pédagogique IA contextualisé (RAG) embarqué dans Moodle sur une infrastructure Docker Swarm.",
         en: "Contextual RAG AI teaching assistant embedded inside Moodle on a Docker Swarm infrastructure."
       },
       desc: {
-        fr: "Conçu en Master 1 SIGLIS à l'UPPA, ce projet combine déploiement cloud résilient et intelligence artificielle générative. MadouGPT s'appuie sur une architecture RAG locale (Open WebUI + APIs Groq/Gemini) intégrée directement dans Moodle, complétée par une API FastAPI de suivi statistique et de mesure SLA adossée à PostgreSQL.",
-        en: "Built during Master 1 SIGLIS at UPPA, this project combines resilient cloud deployment with generative AI. MadouGPT leverages a local RAG stack (Open WebUI + Groq/Gemini APIs) embedded directly into Moodle, paired with a FastAPI analytics and SLA monitoring microservice backed by PostgreSQL."
+        fr: "Conçu en Master 1 SIGLIS à l'UPPA, ce projet combine déploiement cloud résilient et intelligence artificielle générative. L'application est achevée et testée sur environnement Docker Swarm local (Moodle + Open WebUI + FastAPI + PostgreSQL) ; sa mise en ligne publique sur serveur dédié est en cours de préparation.",
+        en: "Built during Master 1 SIGLIS at UPPA, this project combines resilient cloud deployment with generative AI. The application is built and validated on a local Docker Swarm cluster (Moodle + Open WebUI + FastAPI + PostgreSQL); public server hosting is currently being prepared."
       },
       features: {
-        fr:[
+        fr: [
           "Déploiement multi-services haute disponibilité sous Docker Swarm",
           "Assistant IA RAG (MadouGPT) répondant sur la base documentaire des cours",
           "Intégration fluide dans la plateforme e-learning Moodle (educloud-moodle)",
           "Microservice Python / FastAPI pour le suivi d'usage, statistiques et SLA",
           "Persistance et requêtage structuré des métriques dans PostgreSQL"
         ],
-        en:[
+        en: [
           "High-availability multi-service deployment using Docker Swarm",
           "RAG AI assistant (MadouGPT) answering directly from course documentation",
           "Seamless integration into the Moodle LMS platform (educloud-moodle)",
@@ -791,32 +791,32 @@
           "Structured metrics persistence and querying in PostgreSQL"
         ]
       },
-      stack: ['Python','FastAPI','Docker','PostgreSQL','RAG','LLM','Linux']
+      stack: ['Python', 'FastAPI', 'Docker', 'PostgreSQL', 'RAG', 'LLM', 'Linux']
     },
     15: {
       icon: 'fas fa-cogs',
-      category: { fr:'Full-Stack / DevOps', en:'Full-Stack / DevOps' },
-      deploy:   { fr:'Réalisé (Déc. 2026)', en:'Completed (Dec. 2026)' },
-      status:   { fr:'Pipeline CI/CD & Tests au vert', en:'CI/CD Pipeline & Tests Passing' },
-      progress: 95,
-      title:    { fr:'Sports-Reservation — Full-Stack & DevOps CI/CD', en:'Sports-Reservation — Full-Stack & DevOps CI/CD' },
-      tagline:  {
+      category: { fr: 'Full-Stack / DevOps', en: 'Full-Stack / DevOps' },
+      deploy: { fr: 'Déploiement public en cours', en: 'Public Deployment in Progress' },
+      status: { fr: 'Code & CI/CD finalisés (24/24 tests OK) — Mise en ligne en cours', en: 'Code & CI/CD Complete (24/24 tests OK) — Hosting Pending' },
+      progress: 90,
+      title: { fr: 'Sports-Reservation — Full-Stack & DevOps CI/CD', en: 'Sports-Reservation — Full-Stack & DevOps CI/CD' },
+      tagline: {
         fr: "Application campus de réservation sportive industrialisée de bout en bout : tests automatisés, GitLab CI/CD et observabilité.",
         en: "End-to-end industrialized campus sports booking app: automated testing, GitLab CI/CD, and observability."
       },
       desc: {
-        fr: "Développée en équipe en Master 1 SIGLIS à l'UPPA, cette application Full-Stack en TypeScript (Vue 3 / Vite côté client, NestJS côté serveur) met l'accent sur la qualité logicielle et les pratiques DevOps modernes : tests unitaires automatisés, garde-fous RBAC, intégration continue sur GitLab et supervision temps réel.",
-        en: "Developed collaboratively in Master 1 SIGLIS at UPPA, this TypeScript full-stack application (Vue 3 / Vite frontend, NestJS backend) emphasizes software quality and modern DevOps practices: automated unit tests, RBAC guards, GitLab continuous integration, and real-time observability."
+        fr: "Développée en équipe en Master 1 SIGLIS à l'UPPA, cette application Full-Stack en TypeScript (Vue 3 / Vite et NestJS) est finalisée avec ses tests unitaires au vert et sa pipeline GitLab CI/CD. Seule l'exposition publique sur un environnement de démo reste à finaliser.",
+        en: "Developed collaboratively in Master 1 SIGLIS at UPPA, this TypeScript full-stack application (Vue 3 / Vite and NestJS) is complete with all unit tests passing and its GitLab CI/CD pipeline active. Only public demo hosting remains to be finalized."
       },
       features: {
-        fr:[
+        fr: [
           "API NestJS (TypeScript) avec authentification et contrôle d'accès par rôles (Guards)",
           "Interface réactive Vue.js / Vite avec tests unitaires Vitest et Jest (24/24 tests au vert)",
           "Conteneurisation complète (frontend, backend, base MySQL) via Docker",
           "Pipeline GitLab CI/CD automatisant lint, tests unitaires et build",
           "Supervision des métriques applicatives et infrastructure avec Prometheus & Grafana"
         ],
-        en:[
+        en: [
           "NestJS (TypeScript) API with authentication and role-based access guards",
           "Reactive Vue.js / Vite interface with Vitest and Jest unit tests (24/24 passing)",
           "Full containerization (frontend, backend, MySQL database) via Docker",
@@ -824,32 +824,32 @@
           "Application and infrastructure observability using Prometheus & Grafana"
         ]
       },
-      stack: ['Vue.js','NestJS','TypeScript','MySQL','Docker','GitLab CI/CD','Prometheus','Grafana']
+      stack: ['Vue.js', 'NestJS', 'TypeScript', 'MySQL', 'Docker', 'GitLab CI/CD', 'Prometheus', 'Grafana']
     },
     16: {
       icon: 'fas fa-sitemap',
-      category: { fr:'Architecture SI / TOGAF', en:'IS Architecture / TOGAF' },
-      deploy:   { fr:'Réalisé (Nov. 2026)', en:'Completed (Nov. 2026)' },
-      status:   { fr:'Livré & soutenu (M1 SIGLIS)', en:'Delivered & Presented (M1 SIGLIS)' },
+      category: { fr: 'Architecture SI / TOGAF', en: 'IS Architecture / TOGAF' },
+      deploy: { fr: 'Livrable d\'étude (PDF & schémas)', en: 'Architecture Deliverable (PDF & Models)' },
+      status: { fr: 'Étude livrée & soutenue — Dossier disponible sur demande', en: 'Study Delivered & Presented — Report on Request' },
       progress: 100,
-      title:    { fr:'Architecture SI — Transformation Industrielle', en:'Enterprise IS Architecture — Industrial Transformation' },
-      tagline:  {
+      title: { fr: 'Architecture SI — Adour Aéro Systèmes', en: 'Enterprise IS Architecture — Adour Aéro Systèmes' },
+      tagline: {
         fr: "Cartographie d'entreprise TOGAF / ArchiMate, Gap Analysis et trajectoire Cloud souverain pour l'industrie aéronautique.",
         en: "TOGAF / ArchiMate enterprise modeling, Gap Analysis, and sovereign cloud roadmap for aerospace manufacturing."
       },
       desc: {
-        fr: "Étude complète d'architecture d'entreprise réalisée en Master 1 SIGLIS (UPPA) pour accompagner la transformation numérique d'un groupe industriel exigeant : alignement des couches Métier, Applicative et Technologique, sécurité industrielle et conformité réglementaire.",
-        en: "Comprehensive enterprise architecture study completed in Master 1 SIGLIS (UPPA) to guide the digital transformation of a demanding aerospace industrial group: aligning Business, Application, and Technology layers with industrial security and regulatory compliance."
+        fr: "Ce projet est une étude complète d'architecture d'entreprise réalisée en Master 1 SIGLIS (UPPA) — il s'agit d'un dossier de modélisation et de gouvernance (non d'une application web hébergée). Le rapport complet et les vues ArchiMate sont présentables sur demande lors d'un entretien.",
+        en: "This project is a comprehensive enterprise architecture study completed in Master 1 SIGLIS (UPPA) — a modeling and governance deliverable rather than a hosted web app. The complete report and ArchiMate viewpoints can be shared upon request during interviews."
       },
       features: {
-        fr:[
+        fr: [
           "Modélisation complète des architectures existante (As-Is) et cible (To-Be) sous ArchiMate",
           "Application de la méthode TOGAF ADM et analyse d'écarts (Gap Analysis)",
           "Intégration d'un MES central, connectivité machines et traçabilité normative (EN 9100)",
           "Définition d'une zone DMZ industrielle et hébergement Cloud souverain (ISO 27001 / SecNumCloud)",
           "Feuille de route de transformation priorisée par valeur métier et maîtrise des risques"
         ],
-        en:[
+        en: [
           "Complete As-Is and To-Be enterprise architecture modeling using ArchiMate",
           "TOGAF ADM methodology application and structured Gap Analysis",
           "Central MES integration, machine connectivity, and regulatory traceability (EN 9100)",
@@ -857,16 +857,16 @@
           "Prioritized transformation roadmap balancing business value and risk mitigation"
         ]
       },
-      stack: ['ArchiMate','TOGAF','Cloud','DevOps','REST API']
+      stack: ['ArchiMate', 'TOGAF', 'Cloud', 'DevOps', 'REST API']
     },
     17: {
       icon: 'fas fa-brain',
-      category: { fr:'IA / R&D Industrielle', en:'AI / Industrial R&D' },
-      deploy:   { fr:'2026 — 2027', en:'2026 — 2027' },
-      status:   { fr:'Projet tutoré en cours (EPTA / UPPA)', en:'Ongoing Tutored Project (EPTA / UPPA)' },
+      category: { fr: 'IA / R&D Industrielle', en: 'AI / Industrial R&D' },
+      deploy: { fr: '2026 — 2027 (Projet confidentiel)', en: '2026 — 2027 (Confidential Project)' },
+      status: { fr: 'Projet tutoré en cours (EPTA / UPPA)', en: 'Ongoing Tutored Project (EPTA / UPPA)' },
       progress: 40,
-      title:    { fr:'Assistant de Recherche Technique IA — EPTA', en:'AI Technical Search Assistant — EPTA' },
-      tagline:  {
+      title: { fr: 'Assistant de Recherche Technique IA — EPTA', en: 'AI Technical Search Assistant — EPTA' },
+      tagline: {
         fr: "Conception d'un assistant IA contextuel pour accélérer l'accès aux documentations techniques industrielles.",
         en: "Designing a contextual AI assistant to accelerate access to industrial technical documentation."
       },
@@ -875,14 +875,14 @@
         en: "Conducted in collaboration with EPTA as part of the Master 1 SIGLIS tutored project at UPPA, this initiative focuses on designing an intelligent assistant capable of accurately querying complex industrial technical documentation using RAG and semantic search."
       },
       features: {
-        fr:[
+        fr: [
           "État de l'art comparatif des architectures RAG, embeddings et modèles LLM",
           "Cadrage fonctionnel et technique avec les encadrants métiers et R&D",
           "Indexation et recherche sémantique contextualisée sur corpus technique",
           "Évaluation de la pertinence des réponses et maîtrise des hallucinations",
           "Conception d'une interface conversationnelle orientée utilisateurs métiers"
         ],
-        en:[
+        en: [
           "Comparative state-of-the-art analysis of RAG architectures, embeddings, and LLMs",
           "Functional and technical scoping with R&D and domain supervisors",
           "Contextual semantic indexing and retrieval over technical corpora",
@@ -890,32 +890,32 @@
           "Design of a domain-focused conversational search interface"
         ]
       },
-      stack: ['Python','FastAPI','RAG','LLM','PostgreSQL','Docker']
+      stack: ['Python', 'FastAPI', 'RAG', 'LLM', 'PostgreSQL', 'Docker']
     },
     18: {
       icon: 'fas fa-key',
-      category: { fr:'Web / PropTech', en:'Web / PropTech' },
-      deploy:   { fr:'Réalisé (Mai 2026)', en:'Completed (May 2026)' },
-      status:   { fr:'Livré (Projet collaboratif)', en:'Delivered (Team Project)' },
-      progress: 100,
-      title:    { fr:'LoyaLink — Gestion Immobilière & Réclamations', en:'LoyaLink — Property & Claims Management' },
-      tagline:  {
+      category: { fr: 'Web / PropTech', en: 'Web / PropTech' },
+      deploy: { fr: 'Mise en ligne prévue (Hostinger)', en: 'Hosting Planned (Hostinger)' },
+      status: { fr: 'Application finalisée — Déploiement public en cours', en: 'Application Complete — Public Hosting Pending' },
+      progress: 90,
+      title: { fr: 'LoyaLink — Gestion Immobilière & Réclamations', en: 'LoyaLink — Property & Claims Management' },
+      tagline: {
         fr: "Plateforme collaborative Laravel dédiée à la gestion des biens locatifs et au suivi structuré des incidents.",
         en: "Collaborative Laravel platform dedicated to rental property management and structured claims tracking."
       },
       desc: {
-        fr: "Développée en équipe sous Laravel et MySQL, LoyaLink centralise les échanges entre propriétaires, gestionnaires et locataires autour des baux, paiements et réclamations techniques afin d'assurer un suivi clair et réactif.",
-        en: "Developed collaboratively with Laravel and MySQL, LoyaLink centralizes interactions between landlords, property managers, and tenants around leases, payments, and maintenance claims for transparent, responsive follow-up."
+        fr: "Développée en équipe sous Laravel et MySQL, LoyaLink centralise les échanges entre propriétaires, gestionnaires et locataires autour des baux, paiements et réclamations techniques. L'application est finalisée et prête à être déployée sur hébergement PHP/MySQL.",
+        en: "Developed collaboratively with Laravel and MySQL, LoyaLink centralizes interactions between landlords, property managers, and tenants around leases, payments, and maintenance claims. The application is complete and ready for PHP/MySQL hosting deployment."
       },
       features: {
-        fr:[
+        fr: [
           "Gestion des biens, baux locatifs et profils propriétaires/locataires",
           "Création, priorisation et suivi par statut des réclamations techniques",
           "Architecture MVC Laravel propre et gestion collaborative sous Git",
           "Base de données relationnelle MySQL avec historisation des échanges",
           "Tableaux de bord adaptés à chaque rôle utilisateur"
         ],
-        en:[
+        en: [
           "Management of properties, rental leases, and landlord/tenant profiles",
           "Creation, prioritization, and status tracking of maintenance claims",
           "Clean Laravel MVC architecture with collaborative Git workflows",
@@ -923,9 +923,8 @@
           "Role-tailored dashboards for every user profile"
         ]
       },
-      stack: ['PHP','Laravel','MySQL','REST API','Git']
-    }
-  };
+      stack: ['PHP', 'Laravel', 'MySQL', 'REST API', 'Git']
+    } };
 
   /* ═══════════════════════════════════════════════════════
      UI Translations
